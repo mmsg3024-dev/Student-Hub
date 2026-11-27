@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background: #000;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.tag {
+  padding: 12px 24px;
+  border: 1px solid rgba(255, 0, 0, 0.4);
+  border-radius: 999px;
+  background: rgba(255, 0, 0, 0.05);
+
+  backdrop-filter: blur(10px);
+
+  box-shadow:
+    0 0 15px rgba(255, 0, 0, 0.2);
+}
+
+.glass-card {
+  padding: 1rem;
+  border-radius: 1rem;
+
+  background: rgba(255, 255, 255, 0.03);
+
+  border: 1px solid rgba(255, 0, 0, 0.2);
+
+  backdrop-filter: blur(10px);
+}
+
+.neon-strip {
+  position: absolute;
+
+  width: 300px;
+  height: 3px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #ff0000,
+    #ff6666,
+    transparent
+  );
+
+  box-shadow:
+    0 0 10px red,
+    0 0 20px red,
+    0 0 40px red;
+
+  animation: moveStrip 12s linear infinite;
+}
+
+@keyframes moveStrip {
+  from {
+    left: -400px;
+  }
+
+  to {
+    left: 120%;
+  }
+}
+
+.dashboard-card {
+
+  background: rgba(255,255,255,0.04);
+
+  border: 1px solid rgba(255,0,0,0.2);
+
+  padding: 24px;
+
+  text-align: center;
+
+  border-radius: 18px;
+
+  transition: 0.3s;
+}
+
+.dashboard-card:hover {
+
+  transform: translateY(-8px);
+
+  box-shadow:
+    0 0 20px rgba(255,0,0,0.3);
+}
+
+.resource-card {
+
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,0,0,0.2);
+
+  border-radius: 16px;
+
+  padding: 24px;
+}
+
+.resource-btn {
+
+  margin-top: 16px;
+
+  width: 100%;
+
+  background: crimson;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+}
+
+.resource-btn:hover {
+
+  background: #ef4444;
+}
+
+.dashboard-card img {
+  transition: all 0.4s ease;
+}
+
+.dashboard-card:hover img {
+  transform: scale(1.1);
+}
+
+.dashboard-card:hover {
+  border-color: rgba(255, 0, 0, 0.5);
+}
